@@ -14,9 +14,9 @@
         <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
         <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script>
         <script src="https://use.fontawesome.com/releases/v5.11.2/js/all.js" data-auto-replace-svg="nest"></script>
-  
+        
         <script
-        src="https://www.paypal.com/sdk/js?client-id=CLIENT_ID"> // Required. Replace SB_CLIENT_ID with your sandbox client ID.
+        src="https://www.paypal.com/sdk/js?client-id=AQGkZCrVq4SsEYwTgEd2q2Br2_qUEQHZNPPFL6Gi7WwrRHnnlseHT8Y1G277Es_1X6N5fJEluAyzvm0b"> // Required. Replace SB_CLIENT_ID with your sandbox client ID.
         </script>
 
         <link rel="stylesheet" href="css/style.css">
@@ -42,11 +42,13 @@
         </div>
 
         <!-- Payment -->
-        <div class="payment">
-          <h2> Total payment amount: </h2>
-          <h4 id="amt-value"> 0 </h4>
-          <button type="button" class="btn btn-outline-light" id="pay-btn">Pay</button>
-        </div>
+         
+         <div class="payment" id="paypal-container">
+            <h2> Total payment amount: </h2>
+            <h4 id="amt-value"> 0 </h4>
+            <div id="paypal-btn"></div>
+          </div>
+         
         
    </body>
 </html>

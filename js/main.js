@@ -1,9 +1,16 @@
 var jsonStringListOfFood = '{ "items" : [ '     +
-    '{ "name": "carrot",     "price": "5" },'   +
-    '{ "name": "broccoli",   "price": "6" },'   +
-    '{ "name": "corn",       "price": "3" },'   +
-    '{ "name": "onion",      "price": "8" },'   +
-    '{ "name": "potato",     "price": "7" } '   +
+    '{ "name": "carrot",     "price": "1.3" },'   +
+    '{ "name": "broccoli",   "price": "3.5" },'   +
+    '{ "name": "corn",       "price": "0.75" },'   +
+    '{ "name": "onion",      "price": "0.5" },'   +
+    '{ "name": "potato",     "price": "1.5" }, '   +
+    '{ "name": "tomato",     "price": "2" }, '   +
+    '{ "name": "garlic",     "price": "0.3" }, '   +
+    '{ "name": "cucumber",   "price": "1" }, '   +
+    '{ "name": "cabbage",   "price": "2" }, '   +
+    '{ "name": "shanghai_green",   "price": "1.7" }, '   +
+    '{ "name": "lettuce",   "price": "1.9" }, '   +
+    '{ "name": "celery",   "price": "2.6" } '   +
     '] }';
 
 $(document).ready(function(){

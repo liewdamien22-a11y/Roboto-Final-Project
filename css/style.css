@@ -52,3 +52,7 @@ body {
     text-align: center;
     margin: auto;
 }
+#paypal-btn{
+    margin-left: auto;
+    display: inline-block;
+}
